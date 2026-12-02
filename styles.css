@@ -1,0 +1,20 @@
+.container{
+    text-align: center;
+    margin-top: 50px;
+    color: #dc8c8c;
+}
+
+#color-box {
+    width: 200px;
+    height: 200px;
+    margin: 20px auto;
+    border: 1px solid #ccc;
+    background-color: #783939;
+}
+#change-color-btn {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #783939;
+    text-align: center;
+
+}
